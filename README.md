@@ -405,6 +405,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shivam2414024/Leetcode-solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0278-first-bad-version](https://github.com/shivam2414024/Leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/shivam2414024/Leetcode-solutions/tree/master/0349-intersection-of-two-arrays) |
 | [1648-sell-diminishing-valued-colored-balls](https://github.com/shivam2414024/Leetcode-solutions/tree/master/1648-sell-diminishing-valued-colored-balls) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shivam2414024/Leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
@@ -909,4 +910,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/shivam2414024/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shivam2414024/Leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shivam2414024/Leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
